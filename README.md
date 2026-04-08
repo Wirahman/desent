@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Desent
+
+Desent is an interactive workspace studio built with Next.js. The current prototype focuses on a simple visual experience where users can explore and arrange items in a workspace-style interface.
 
 ## Getting Started
 
-First, run the development server:
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Short Write-Up
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+I chose Next.js because I am currently building a social media platform with Golang and Next.js, so I am already familiar with the ecosystem and development flow. I also chose Tailwind CSS for the same reason: it helps me move quickly, keep styling consistent, and build UI efficiently without leaving the component structure.
 
-## Learn More
+My approach in this project was to keep the implementation practical and fast to iterate on. I focused on building a clean frontend structure first, with reusable components and a lightweight state flow that can be expanded later as the product grows.
 
-To learn more about Next.js, take a look at the following resources:
+If I had 2 more days, I would start integrating third-party services that are already relevant to my existing application stack, especially payments through Midtrans. That would allow the project to move closer to a real production-ready transaction flow instead of staying only as a visual prototype.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+If I had 1 more week, I would expand the platform into a more complete marketplace system by adding consumer, producer, product, and transaction features. This would help the application owner analyze which products are the best-selling in the market, which items attract the most customer interest, and how demand changes over time.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+I would also add digital wallet support such as GoPay and similar payment options, so customers would not always need to complete payment immediately on the same day. A balance or stored-value system would make transactions more flexible and more convenient for repeat users.
 
-## Deploy on Vercel
+To make the platform more engaging, I would introduce a temporary rewards currency that acts like a bonus. Users could collect it through transactions and later use it to reduce rental costs. Once enough data has been collected, I would also build a recommendation feature to suggest products based on transaction behavior and demand patterns.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Authentication would be another important addition, since login and user accounts would help create a more personalized experience and encourage users to stay longer while browsing products. To improve communication, I would also add a chat feature that buyers can use to submit complaints or ask questions.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+If a client does not respond within one hour, I would be interested in adding an AI assistant that can answer user questions based on structured application data such as products, transactions, and related records. On top of that, I would build dashboard-style analytics with charts showing how many items are rented each month, which items are rented most often, and when they are due.
+
+## Deployment
+
+This project is intended to be deployed on Vercel as a Next.js application.
