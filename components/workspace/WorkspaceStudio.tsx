@@ -992,20 +992,20 @@ export default function WorkspaceStudio() {
 
             <div className="rounded-[28px] border border-slate-200 bg-slate-50/80 p-5">
               <div className="flex items-center justify-between gap-4 py-2 text-sm text-slate-600">
-                <span>Total harga seharusnya</span>
+                <span>The total price should be</span>
                 <span className="font-semibold text-slate-950">
                   {formatPrice(totalOriginalPrice)}
                 </span>
               </div>
               <div className="flex items-center justify-between gap-4 py-2 text-sm text-slate-600">
-                <span>Total diskon</span>
+                <span>Total discount</span>
                 <span className="font-semibold text-emerald-600">
                   -{formatPrice(totalDiscount)}
                 </span>
               </div>
               <div className="mt-2 flex items-center justify-between gap-4 border-t border-slate-200 pt-4">
                 <span className="text-base font-semibold text-slate-950">
-                  Total harga bayar
+                  Total price paid
                 </span>
                 <span className="text-2xl font-semibold text-slate-950">
                   {formatPrice(totalPrice)}
@@ -1028,7 +1028,7 @@ export default function WorkspaceStudio() {
                 }}
                 className="rounded-full bg-slate-950 px-5 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
               >
-                Bayar
+                Paid
               </button>
             </div>
           </div>
