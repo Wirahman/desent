@@ -293,11 +293,11 @@ export default function WorkspaceEditor({ onCatalogDrop }: WorkspaceEditorProps)
               Empty Studio
             </p>
             <h4 className="mt-3 text-2xl font-semibold tracking-tight text-slate-950">
-              Tarik mood board kamu dari kiri.
+              Drag your mood board from the left.
             </h4>
             <p className="mt-3 text-sm leading-7 text-slate-500">
-              Klik item dari katalog untuk menambahkannya ke canvas, lalu geser
-              posisinya sampai komposisinya pas.
+              Click an item from the catalog to add it to the canvas, then drag it
+              to fit the composition.
             </p>
           </div>
         </div>

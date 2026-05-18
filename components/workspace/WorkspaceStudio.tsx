@@ -79,7 +79,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'monitor-wave',
     name: 'AquaView Monitor',
     category: 'monitor',
-    description: '27 inch IPS display untuk kerja visual, design deck, dan task harian.',
+    description: '27 inch IPS display for visual work, design decks, and daily tasks.',
     price: 220000,
     originalPrice: 280000,
     availabilityText: 'Only 4 left',
@@ -97,7 +97,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'monitor-arc',
     name: 'Spectrum Pro Display',
     category: 'monitor',
-    description: 'Panel lebar dengan warna lebih punchy untuk presentation corner.',
+    description: 'Wide panel with more vibrant colors for presentation corners.',
     price: 260000,
     originalPrice: 290000,
     availabilityText: '7 available',
@@ -115,7 +115,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'laptop-office',
     name: 'Office Windows Laptop',
     category: 'computer',
-    description: 'Laptop kerja praktis untuk admin task, spreadsheet, dan hybrid setup.',
+    description: 'Practical work laptop for admin tasks, spreadsheets, and hybrid setups.',
     price: 180000,
     originalPrice: 230000,
     availabilityText: '7 available',
@@ -133,7 +133,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'desktop-studio',
     name: 'Studio Mini Desktop',
     category: 'computer',
-    description: 'Desktop compact untuk editing ringan dan workstation meja tetap.',
+    description: 'Compact desktop for light editing and stationary workstations.',
     price: 240000,
     originalPrice: 300000,
     availabilityText: 'Only 3 left',
@@ -151,7 +151,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'walking-pad',
     name: 'Foldable Walking Pad',
     category: 'health',
-    description: 'Cardio corner compact untuk daily movement tanpa makan banyak ruang.',
+    description: 'Compact cardio corner for daily movement without taking up much space.',
     price: 320000,
     originalPrice: 380000,
     availabilityText: 'Only 2 left',
@@ -169,7 +169,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'spinning-bike',
     name: 'Home Spinning Bike',
     category: 'health',
-    description: 'Bike indoor untuk sudut studio yang ingin tetap aktif dan premium.',
+    description: 'Indoor bike for studio corners that want to stay active and premium.',
     price: 410000,
     originalPrice: 500000,
     availabilityText: 'Only 1 left',
@@ -187,7 +187,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'keyboard-mx',
     name: 'Logitech MX Keyboard',
     category: 'accessories',
-    description: 'Keyboard wireless full-size buat setup rapi dan produktif.',
+    description: 'Wireless full-size keyboard for a neat and productive setup.',
     price: 65000,
     originalPrice: 80000,
     availabilityText: 'Only 2 left',
@@ -205,7 +205,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'keyboard-magic',
     name: 'Magic Keyboard',
     category: 'accessories',
-    description: 'Profil tipis dan clean untuk meja kerja yang minimal dan terang.',
+    description: 'Thin and clean profile for a minimal and bright desk setup.',
     price: 85000,
     availabilityText: 'Unavailable',
     availabilityTone: 'red',
@@ -221,7 +221,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'air-purifier',
     name: 'Smart Air Purifier',
     category: 'smart',
-    description: 'Bikin ruang terasa bersih dan lebih nyaman untuk kerja panjang.',
+    description: 'Makes the room feel clean and more comfortable for long work sessions.',
     price: 95000,
     availabilityText: 'Only 2 left',
     availabilityTone: 'amber',
@@ -237,7 +237,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'dehumidifier-smart',
     name: 'Smart Dehumidifier',
     category: 'smart',
-    description: 'Cocok untuk ruangan lembap dengan footprint ramping dan bersih.',
+    description: 'Ideal for humid rooms with a slim profile and clean design.',
     price: 110000,
     availabilityText: 'Only 4 left',
     availabilityTone: 'amber',
@@ -253,7 +253,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'ps5-console',
     name: 'PlayStation 5',
     category: 'gaming',
-    description: 'Console centerpiece untuk entertainment zone atau game corner.',
+    description: 'Console centerpiece for entertainment zones or game corners.',
     price: 280000,
     originalPrice: 350000,
     availabilityText: 'Only 5 left',
@@ -271,7 +271,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'switch-oled',
     name: 'Nintendo Switch OLED',
     category: 'gaming',
-    description: 'Portable gaming set yang tetap cocok masuk di rak atau meja samping.',
+    description: 'Portable gaming set that remains a great fit for shelves or side tables.',
     price: 220000,
     originalPrice: 250000,
     availabilityText: 'Only 5 left',
@@ -289,7 +289,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'chair-a',
     name: 'Arc Lounge Chair',
     category: 'chair',
-    description: 'Seat santai untuk fokus lama tanpa bikin layout terasa berat.',
+    description: 'Relaxing seat for long focus sessions without making the layout feel heavy.',
     price: 150000,
     originalPrice: 190000,
     availabilityText: 'Unavailable',
@@ -307,7 +307,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'chair-b',
     name: 'Pebble Task Chair',
     category: 'chair',
-    description: 'Siluet lebih ringan, cocok untuk setup compact dan modern.',
+    description: 'Lightweight silhouette, perfect for compact and modern setups.',
     price: 180000,
     availabilityText: 'Only 3 left',
     availabilityTone: 'amber',
@@ -323,7 +323,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'desk-bali',
     name: 'Electric Adjustable Desk',
     category: 'desk',
-    description: 'Electric height adjustment untuk setup kerja duduk-berdiri yang lebih fleksibel.',
+    description: 'Electric height adjustment for a more flexible sitting-standing work setup.',
     price: 250000,
     originalPrice: 300000,
     availabilityText: '9+ available',
@@ -341,7 +341,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'desk-manual',
     name: 'Mechanical Adjustable Desk',
     category: 'desk',
-    description: 'Versi manual yang tetap clean dan cocok untuk workspace modular.',
+    description: 'Manual version that remains clean and suitable for modular workspaces.',
     price: 210000,
     availabilityText: 'Unavailable',
     availabilityTone: 'red',
@@ -357,7 +357,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'lamp-aurora',
     name: 'Smart LED Desk Lamp',
     category: 'light',
-    description: 'Lampu meja ramping yang tampil premium dan pas untuk setup modern.',
+    description: 'Thin and premium-looking desk lamp perfect for modern setups.',
     price: 95000,
     originalPrice: 120000,
     availabilityText: 'Only 2 left',
@@ -375,7 +375,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'whiteboard-magnetic',
     name: 'Magnetic Whiteboard',
     category: 'whiteboard',
-    description: 'Flip chart magnetic whiteboard dengan bonus markers dan accessories.',
+    description: 'Flip chart magnetic whiteboard with bonus markers and accessories.',
     price: 145000,
     originalPrice: 180000,
     availabilityText: '8 available',
@@ -393,7 +393,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'whiteboard-standing',
     name: 'Standing Whiteboard',
     category: 'whiteboard',
-    description: 'Whiteboard besar untuk workshop, sprint room, atau planning zone.',
+    description: 'Large whiteboard for workshops, sprint rooms, or planning zones.',
     price: 190000,
     availabilityText: '8 available',
     availabilityTone: 'green',
@@ -409,7 +409,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'decor-shelf',
     name: 'Mood Shelf',
     category: 'decor',
-    description: 'Elemen dekor tipis untuk menambah karakter tanpa ramai.',
+    description: 'Thin decor element to add character without being overwhelming.',
     price: 80000,
     availabilityText: 'Only 3 left',
     availabilityTone: 'amber',
@@ -425,7 +425,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'plant-corner',
     name: 'Corner Plant',
     category: 'decor',
-    description: 'Aksen hijau yang bikin ruang terasa lebih segar dan ramah.',
+    description: 'Green accent that makes the room feel fresher and more welcoming.',
     price: 60000,
     availabilityText: 'Only 4 left',
     availabilityTone: 'amber',
@@ -441,7 +441,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'speaker-marshall',
     name: 'Marshall Woburn Speaker',
     category: 'audio',
-    description: 'Speaker statement piece untuk lounge desk atau creative room.',
+    description: 'Statement speaker piece for lounge desks or creative rooms.',
     price: 170000,
     originalPrice: 210000,
     availabilityText: 'Only 1 left',
@@ -459,7 +459,7 @@ const PRODUCT_CATALOG: CatalogProduct[] = [
     productId: 'speaker-homepod',
     name: 'Apple HomePod',
     category: 'audio',
-    description: 'Speaker pintar compact dengan bentuk sederhana dan clean.',
+    description: 'Smart and compact speaker with a simple and clean design.',
     price: 120000,
     availabilityText: 'Only 3 left',
     availabilityTone: 'amber',
@@ -633,10 +633,10 @@ export default function WorkspaceStudio() {
               Workspace Composer
             </p>
             <h2 className="max-w-2xl text-3xl font-semibold leading-tight tracking-tight text-slate-950 sm:text-5xl">
-              Susun furnitur, perangkat, lalu bentuk studio kerja yang terasa rapi, hidup, dan layak dipamerkan.
+              Arrange the furniture, equipment, and then create a work studio that feels neat, lively, and worthy of display.
             </h2>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
-              Atur sendiri meja kerja impianmu dengan drag & drop editor yang mudah digunakan, katalog produk yang lengkap, dan visual yang lebih kaya untuk membantu kamu membayangkan ruang kerja idealmu.
+              Customize your dream desk with an easy-to-use drag & drop editor, a complete product catalog, and richer visuals to help you envision your ideal workspace.
             </p>
           </div>
 
@@ -646,7 +646,7 @@ export default function WorkspaceStudio() {
                 Experience
               </p>
               <p className="mt-3 text-xl font-semibold leading-snug">
-                Drag & drop editor dengan katalog yang sekarang terasa seperti showroom.
+                Drag & drop editor with catalog that now feels like a showroom.
               </p>
             </div>
             <div className="rounded-[28px] border border-slate-200/70 bg-white/80 px-5 py-5 shadow-[0_18px_50px_rgba(15,23,42,0.06)]">
@@ -654,7 +654,7 @@ export default function WorkspaceStudio() {
                 Catalog
               </p>
               <p className="mt-3 text-xl font-semibold leading-snug text-slate-900">
-                Kursi, desk, lighting, decor, monitor, computer, fitness, accessories, smart home, gaming, dan audio semua tetap ada.
+                Chairs, desks, lighting, decor, monitors, computers, fitness, accessories, smart home, gaming, and audio are all still available.
               </p>
             </div>
             <div className="rounded-[28px] border border-slate-200/70 bg-[linear-gradient(135deg,rgba(0,230,118,0.16),rgba(255,255,255,0.95))] px-5 py-5 shadow-[0_18px_50px_rgba(0,230,118,0.12)]">
@@ -662,7 +662,7 @@ export default function WorkspaceStudio() {
                 Visuals
               </p>
               <p className="mt-3 text-xl font-semibold leading-snug text-slate-950">
-                Jadikan meja kerjamu terasa lebih hidup dengan visual yang lebih kaya, detail, dan warna yang lebih punchy.
+                Make your work desk feel more alive with richer visuals, details, and punchier colors.
               </p>
             </div>
           </div>
@@ -786,13 +786,13 @@ export default function WorkspaceStudio() {
                   Editor
                 </p>
                 <h3 className="mt-1 text-xl font-semibold text-slate-950">
-                  Geser item langsung di studio canvas
+                  Drag items directly in the studio canvas
                 </h3>
               </div>
               <div className="flex items-center gap-3">
                 <div className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm text-slate-500 shadow-sm">
                   <Layers3 className="h-4 w-4 text-monis-accent" />
-                  Klik item untuk memilih
+                  Click for select the item
                 </div>
                 <button
                   type="button"
@@ -817,7 +817,7 @@ export default function WorkspaceStudio() {
                   Setup Summary
                 </p>
                 <h3 className="mt-1 text-2xl font-semibold text-slate-950">
-                  Komposisi kamu
+                  Your composition
                 </h3>
               </div>
 
@@ -876,7 +876,7 @@ export default function WorkspaceStudio() {
                   </div>
                 ) : (
                   <p className="text-sm leading-6 text-slate-500">
-                    Belum ada item yang dipilih. Klik salah satu objek di canvas untuk melihat detail dan menghapusnya.
+                    No items are selected yet. Click an object on the canvas to view details and delete it.
                   </p>
                 )}
               </div>
@@ -884,7 +884,7 @@ export default function WorkspaceStudio() {
               <div className="min-h-0 flex-1 space-y-3 overflow-y-auto pr-1">
                 {placedItems.length === 0 ? (
                   <div className="rounded-[28px] border border-dashed border-slate-200 bg-slate-50 px-4 py-5 text-sm leading-6 text-slate-500">
-                    Mulai dari panel kiri. Tiap klik akan menambahkan elemen baru ke canvas.
+                    Start from the left panel. Each click will add a new element to the canvas.
                   </div>
                 ) : (
                   placedItems.map((item) => (
@@ -933,7 +933,7 @@ export default function WorkspaceStudio() {
                   Cart Summary
                 </p>
                 <h3 className="mt-2 text-3xl font-semibold text-slate-950">
-                  Item yang dipilih
+                  Selected Items
                 </h3>
               </div>
               <button
@@ -948,7 +948,7 @@ export default function WorkspaceStudio() {
             <div className="mb-5 max-h-[360px] space-y-3 overflow-y-auto pr-1">
               {cartItems.length === 0 ? (
                 <div className="rounded-[24px] border border-dashed border-slate-200 bg-slate-50 px-5 py-6 text-sm leading-6 text-slate-500">
-                  Belum ada item di cart. Drag produk ke canvas atau tekan tombol add dulu.
+                  No items in the cart. Drag products to the canvas or click the add button first.
                 </div>
               ) : (
                 cartItems.map((item) => (
